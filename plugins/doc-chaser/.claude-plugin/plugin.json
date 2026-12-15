@@ -1,0 +1,22 @@
+{
+  "name": "doc-chaser",
+  "displayName": "Doc Chaser by Apraxo",
+  "version": "0.7.0",
+  "description": "Client document chasing for professional-services firms: general intake request lists, received-document checks, client reminder sequences and the cost of chasing. Add doc-chaser-tax, doc-chaser-mortgage or doc-chaser-legal for source-backed request lists in those fields. Every output is a draft for a professional to review.",
+  "author": {
+    "name": "Apraxo",
+    "url": "https://github.com/TryApraxo"
+  },
+  "homepage": "https://github.com/TryApraxo/doc-chaser",
+  "repository": "https://github.com/TryApraxo/doc-chaser",
+  "license": "MIT",
+  "keywords": [
+    "doc-chaser",
+    "client-intake",
+    "document-requests",
+    "reminders",
+    "agency",
+    "legal"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

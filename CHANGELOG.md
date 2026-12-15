@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.7.0 (2026-12-15)
+
+- **Split into four plugins** in one marketplace, so that each stays under the plugin directory's 500 KiB text limit for organizations that are not Verified (0.5.0 and 0.6.0 were over it):
+  - `doc-chaser`: core skills.
+  - `doc-chaser-tax`: tax request lists, WISP and Safeguards.
+  - `doc-chaser-mortgage`: mortgage and SBA lists, TRID, gift letters and Reg B notices.
+  - `doc-chaser-legal`: immigration, bankruptcy, EEOC, benefits and disaster lists.
+- The request-list skill comes as one skill per plugin: `building-document-request-lists` (core, general intake), `building-tax-request-lists`, `building-mortgage-request-lists` and `building-legal-request-lists`. Each has its own index and sources file, and tells the user which plugin to install when another field is asked for.
+- Plugins live in `plugins/<name>/`. `docs/` and the root README stay outside the plugin folders.
+- Evals moved into each plugin; two new cases for `doc-chaser-legal`.
+- **Upgrading from 0.6.0:** the core plugin no longer contains the tax, mortgage or legal lists. Install the field plugins you use.
+
 ## 0.6.0 (2026-11-26)
 
 - 26 new request-list templates, every item citing an official source read on 2026-11-26:
