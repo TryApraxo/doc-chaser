@@ -1,5 +1,3 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="Apraxo logo" width="120"></p>
-
 # Doc Chaser for Legal and Benefits by Apraxo
 
 Source-backed client document request lists for immigration, bankruptcy, employment and benefits work: what the client gathers, item by item, with the official source for each.

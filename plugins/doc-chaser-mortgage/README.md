@@ -1,5 +1,3 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="Apraxo logo" width="120"></p>
-
 # Doc Chaser for Mortgage by Apraxo
 
 Source-backed borrower needs lists for mortgage and small-business lending, plus gift letters, Regulation B notices of incomplete application and TRID disclosure dates.

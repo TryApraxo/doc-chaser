@@ -1,5 +1,3 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="Apraxo logo" width="120"></p>
-
 # Doc Chaser by Apraxo
 
 The core of Doc Chaser: ask clients for the right documents, check what came back, chase what is missing and see what chasing costs. Field-specific request lists come in three companion plugins: `doc-chaser-tax`, `doc-chaser-mortgage` and `doc-chaser-legal`.

@@ -47,7 +47,7 @@
         {
           "id": "notice",
           "label": "The Marketplace notice that lists what to confirm and the deadline",
-          "detail": "Found under Messages in the Marketplace account. Deadlines: 90 days for information that doesn't match (like household income), 95 days for citizenship and immigration status, 30 days for a loss-of-coverage Special Enrollment Period. Uploads must be .pdf, .jpeg, .jpg, .gif, .xml, .png, .tiff or .bmp and under 10 MB; documents are not accepted by email or fax.",
+          "detail": "Found under Messages in the Marketplace account. Deadlines: 90 days for information that doesn't match (like household income), 95 days for citizenship and immigration status, 30 days for a loss-of-coverage Special Enrollment Period. Uploads must be PDF, JPEG, JPG, GIF, XML, PNG, TIFF or BMP files under 10 MB; documents are not accepted by email or fax.",
           "when": [],
           "basis": "hc-deadlines"
         },

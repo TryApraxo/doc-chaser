@@ -1,5 +1,3 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="Apraxo logo" width="120"></p>
-
 # Doc Chaser for Tax by Apraxo
 
 Source-backed document request lists for tax and accounting work, plus the two compliance chores small tax shops put off: the Written Information Security Plan and the FTC Safeguards Rule.
