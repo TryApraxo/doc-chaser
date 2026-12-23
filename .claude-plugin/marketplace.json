@@ -7,8 +7,23 @@
   "plugins": [
     {
       "name": "doc-chaser",
-      "source": "./",
-      "description": "Document request lists, received-document checks, client reminders, gift letters, TRID dates, a Safeguards Rule gap check and a WISP draft for professional-services firms."
+      "source": "./plugins/doc-chaser",
+      "description": "Client document chasing for professional-services firms: general intake request lists, received-document checks, client reminder sequences and the cost of chasing. Source-backed request lists for tax, mortgage and legal work come in the companion plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal."
+    },
+    {
+      "name": "doc-chaser-tax",
+      "source": "./plugins/doc-chaser-tax",
+      "description": "Source-backed document request lists for tax and accounting work (1040 variants, ITIN, credit proof, estate tax, 1099s, R&D credit, FBAR, FIRPTA, IRS collection and offers in compromise, payroll, bookkeeping, 501(c)(3), VCP), plus a WISP draft and an FTC Safeguards Rule gap check."
+    },
+    {
+      "name": "doc-chaser-mortgage",
+      "source": "./plugins/doc-chaser-mortgage",
+      "description": "Source-backed borrower needs lists (conventional, FHA, 203(k), VA, condo project, closing, hardship, SBA loans), plus gift letters, Regulation B notices of incomplete application and TRID disclosure dates."
+    },
+    {
+      "name": "doc-chaser-legal",
+      "source": "./plugins/doc-chaser-legal",
+      "description": "Source-backed client document request lists for immigration (I-130, I-485, N-400, I-751, I-864, I-765), bankruptcy, EEOC charges, Social Security disability, VA claims, HealthCare.gov document requests, FAFSA verification, FEMA assistance and NFIP flood claims."
     }
   ]
 }
