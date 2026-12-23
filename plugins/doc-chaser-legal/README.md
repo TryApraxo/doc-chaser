@@ -64,10 +64,10 @@ Your conversation with Claude is handled under the terms of the Claude product y
 
 | Content | Source |
 |---|---|
-| Immigration | I-130 for a spouse; I-130 for a parent, child or sibling; I-485 family-based; N-400 naturalization |
+| Immigration | USCIS Form I-130 and I-485 instructions, the I-485 initial evidence checklist, and Form M-477 |
 | 0.6.0 immigration and EEOC | USCIS I-751, I-864 (edition 08/24/26) and I-765 instructions and initial-evidence checklists; EEOC charge-filing pages, Public Portal guide and Compliance Manual Section 602 |
-| Bankruptcy | Chapter 7; chapter 13 |
-| Social Security disability | Adult; child |
+| Bankruptcy | 11 U.S.C. 521 and 1308; Bankruptcy Rule 4002; U.S. Courts Bankruptcy Basics; U.S. Trustee Program |
+| Social Security disability | SSA Adult and Child Disability Starter Kits; SSA online application checklist |
 | 0.6.0 benefits and disaster | HealthCare.gov data-matching pages; FSA Handbook 2026–27 Application and Verification Guide ch. 4; VA.gov evidence pages; DisasterAssistance.gov checklist; FEMA occupancy and ownership page; NFIP Claims Checklist for Policyholders; 44 CFR Part 61 App. A(1) |
 
 Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exact document, edition and URL for its items. Rules and guides change: check the linked source before relying on a specific requirement. The adaptation of government material is not endorsed by any agency.

@@ -70,11 +70,11 @@ Your conversation with Claude is handled under the terms of the Claude product y
 | Mortgage lists | CFPB, [Create a loan application packet](https://www.consumerfinance.gov/owning-a-home/prepare/create-a-loan-application-packet/); Fannie Mae Selling Guide [B3-4.3-04, Personal Gifts](https://selling-guide.fanniemae.com/sel/b3-4.3-04/personal-gifts) |
 | Mortgage variants | Fannie Mae Selling Guide income, asset and rental topics; HUD Handbook 4000.1 (issued August 12, 2026); VA.gov Certificate of Eligibility pages; Fannie Mae/Freddie Mac Form 710 |
 | 0.6.0 mortgage add-ons | HUD Handbook 4000.1 section II.A.8.a (203(k)); Fannie Mae Selling Guide B4-2 and B7 project and insurance topics; Freddie Mac condo FAQ; CFPB closing checklist and Buying a House pages |
-| SBA loans and banking | 7(a) application; disaster loan for a business; disaster loan for a home; business bank account |
+| SBA | 13 CFR 120.191; SBA Forms 1919, 413, 5 and 5C; SBA.gov |
 | Gift letter rules | Fannie Mae Selling Guide [B3-4.3-04, Personal Gifts](https://selling-guide.fanniemae.com/sel/b3-4.3-04/personal-gifts) (topic dated 02/04/2026) |
 | Gift letter variants | Freddie Mac Guide 5501.4; HUD Handbook 4000.1; VA Pamphlet 26-7 chapter 4; Fannie Mae B3-4.3-05 |
 | TRID timing | Regulation Z, [12 CFR 1026.19](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/) and [1026.2](https://www.consumerfinance.gov/rules-policy/regulations/1026/2/) |
-| Notice of incomplete application | Written notice; written notice after an oral request (Regulation B Form C-6) |
+| Notice of incomplete application | Regulation B, [12 CFR 1002.9](https://www.consumerfinance.gov/rules-policy/regulations/1002/9/) and Appendix C, Form C-6 |
 
 Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exact document, edition and URL for its items. Rules and guides change: check the linked source before relying on a specific requirement. The adaptation of government material is not endorsed by any agency.
 

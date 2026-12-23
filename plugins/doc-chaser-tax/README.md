@@ -72,7 +72,7 @@ Your conversation with Claude is handled under the terms of the Claude product y
 |---|---|
 | Individual tax return list | IRS, [Gather your documents](https://www.irs.gov/filing/gather-your-documents) |
 | Tax variants, ITIN, credit proof, business records | IRS: free tax preparation checklist, Form 13614-C, Publications 583, 527, 587 and 463, Form W-7 instructions, Forms 886-H-EIC, 886-H-DEP, 886-H-HOH and 886-H-AOC |
-| Payroll onboarding | New employee (Form W-4 and Form I-9 Lists A, B, C); new contractor (Form W-9); new employer client (Form 8655, EIN, EFTPS) |
+| Payroll | IRS hiring-employees and independent-contractor pages, Forms W-9 and 8655; USCIS Form I-9 (edition 01/20/25) and its Lists of Acceptable Documents |
 | 0.6.0 tax, IRS collection, nonprofit and retirement plan lists | IRS Instructions for Forms 706 (Rev. July 2026), 1099-MISC/NEC (Rev. December 2026), 6765, 8288-B, 8288, 8938, 8857, 1023, 8950; Publication 1099 (2026); Forms 433-A and 433-B (Rev. 6-2026), 433-F, 656-B booklet (Rev. 4-2026), 656-L; Publications 971 and 1854; Rev. Proc. 2021-30; FinCEN FBAR filing instructions |
 | WISP template | IRS [Publication 5708](https://www.irs.gov/pub/irs-pdf/p5708.pdf) (Rev. 8-2024), a US government work, adapted |
 | Safeguards Rule questions and summary | FTC, [Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know); [16 CFR 314.4](https://www.law.cornell.edu/cfr/text/16/314.4) and [314.6](https://www.law.cornell.edu/cfr/text/16/314.6) |
