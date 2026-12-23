@@ -1,7 +1,7 @@
 {
   "name": "doc-chaser-legal",
   "displayName": "Doc Chaser for Legal and Benefits by Apraxo",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Source-backed client document request lists for immigration (I-130, I-485, N-400, I-751, I-864, I-765), bankruptcy, EEOC charges, Social Security disability, VA claims, HealthCare.gov document requests, FAFSA verification, FEMA assistance and NFIP flood claims. Every output is a draft for a professional to review.",
   "author": {
     "name": "Apraxo",

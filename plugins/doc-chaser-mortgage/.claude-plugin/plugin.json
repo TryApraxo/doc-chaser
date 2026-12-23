@@ -1,7 +1,7 @@
 {
   "name": "doc-chaser-mortgage",
   "displayName": "Doc Chaser for Mortgage by Apraxo",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Source-backed borrower needs lists (conventional, FHA, 203(k), VA, condo project, closing, hardship, SBA loans), plus gift letters, Regulation B notices of incomplete application and TRID disclosure dates. Every output is a draft for a professional to review.",
   "author": {
     "name": "Apraxo",

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.2 (2026-12-22)
+
+- `building-document-request-lists`: the skill description no longer has a colon in the middle of a sentence. A standard YAML reader rejected the whole header because of it, although Claude Code read it.
+- The Security Six and data theft checklists now end with a short list of what their source tags, such as [4557], mean. Until now that was only in the template's header, which is left out of the finished document.
+
 ## 0.7.1 (2026-12-22)
 
 - Templates for gift letters, incomplete-application notices, security plans and checklists: the notes at the top are now a visible header instead of a hidden comment. The skills leave the header out of the finished document.
