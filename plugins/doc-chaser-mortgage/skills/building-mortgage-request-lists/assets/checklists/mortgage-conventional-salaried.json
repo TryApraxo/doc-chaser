@@ -103,7 +103,7 @@
         {
           "id": "paystub",
           "label": "Most recent pay stub",
-          "detail": "Dated no earlier than 30 days before the initial loan application date and showing all year-to-date earnings. Must be computer-generated or typed by the employer (a pay stub downloaded from the Internet is fine) and name the employer. Alternative: the employer completes a Request for Verification of Employment (Form 1005) for the lender.",
+          "detail": "Dated no earlier than 30 days before the initial loan application date and showing all year-to-date earnings. Must be computer-generated or typed by the employer (a pay stub the borrower gets online is fine) and name the employer. Alternative: the employer completes a Request for Verification of Employment (Form 1005) for the lender.",
           "when": [],
           "basis": "employment-docs"
         },

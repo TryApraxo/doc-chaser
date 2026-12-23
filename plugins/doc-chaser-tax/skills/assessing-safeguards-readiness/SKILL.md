@@ -46,6 +46,6 @@ Find out where a firm stands against each element of the FTC Safeguards Rule and
 - **"We have antivirus" is not an answer** to any single question. Map what the user says to the specific element, and ask when it does not clearly fit.
 - **Multi-factor authentication means every system with customer information**, including email and cloud storage where client documents sit, not only the tax or loan software.
 - **An unwritten practice is `partial`.** The rule requires a written program.
-- **Do not collect secrets.** Ask whether a control exists, never for passwords, keys, account numbers or client data.
+- **Keep sensitive details out.** Ask whether a control exists, never for passwords, keys, account numbers or client data.
 - **Other rules are out of scope.** State breach-notification laws, IRS e-file provider requirements, and lender or investor security requirements apply separately. Say so.
 - **The rule can change.** The questions were built from the FTC's guide and 16 CFR 314.4 and 314.6 as read on 2026-11-11. The report links the source; tell the user to check it.

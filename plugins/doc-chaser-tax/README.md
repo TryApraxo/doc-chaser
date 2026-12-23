@@ -39,30 +39,20 @@ The full index, with a "use when" line for each file, is in [template-index.md](
 - "Draft our WISP. Three people, Drake on two desktops, clients email us documents, no MFA yet."
 - "Two-person tax shop, 400 clients, MFA on the tax software but not on email. Where do we stand on the Safeguards Rule?"
 
-## Install
+## Companion plugins
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add TryApraxo/doc-chaser
-```
-
-```bash
-claude plugin install doc-chaser-tax@apraxo-plugins
-```
-
-The other Doc Chaser plugins (`doc-chaser`, `doc-chaser-tax`, `doc-chaser-mortgage`, `doc-chaser-legal`) install the same way and work alongside this one. To try it from a local copy without installing, run `claude --plugin-dir .` in this folder.
+This plugin works on its own and alongside the others: `doc-chaser` (received-document checks, client reminders and the cost of chasing), `doc-chaser-mortgage` (mortgage and small-business lending) and `doc-chaser-legal` (legal and benefits work).
 
 ## Requirements
 
-None. The plugin is instructions, reference files and data only: no scripts, no programs and nothing to install.
+None. The plugin is instructions, reference files and data only, with no scripts and no programs.
 
 ## What the plugin runs, sends and stores
 
 - **Runs:** nothing. The plugin contains no scripts, hooks or programs. Where a calculation is needed, the skill gives Claude the formula or counting method and check cases.
 - **Sends:** nothing. The plugin has no MCP servers, no hooks and no network calls.
 - **Stores:** nothing. If you ask for a file, such as a request list as CSV, Claude writes it where you ask.
-- **Collects:** no personal data, no analytics, no credentials. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
+- **Collects:** no personal data, no analytics and no sign-in details. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
 
 Your conversation with Claude is handled under the terms of the Claude product you use; this plugin adds no data handling of its own.
 
@@ -88,15 +78,7 @@ Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exa
 - The Safeguards check is a self-assessment from your own answers. It is not an audit and never concludes that a firm complies.
 - Templates built from an agency form follow the edition named in the file. Check the agency's current edition before filing.
 
-## Checks and evals
-
-```bash
-claude plugin validate --profile directory --strict .
-```
-
-```bash
-claude plugin eval .
-```
+## Evals
 
 The `evals/` folder holds six end-to-end cases, each run with and without the plugin.
 

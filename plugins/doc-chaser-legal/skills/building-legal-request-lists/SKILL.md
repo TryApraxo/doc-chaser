@@ -35,7 +35,7 @@ Produce the list a firm sends a client at the start of an engagement: every docu
 
 ## No template fits
 
-For an engagement type the index does not cover, check whether another Doc Chaser plugin covers it: `doc-chaser-tax` (tax, IRS collection, payroll, bookkeeping, nonprofit and retirement plan lists); `doc-chaser-mortgage` (mortgage, SBA and business bank account lists). If one does, tell the user to install it. Otherwise say there is no bundled template, then draft a list in the same shape: sections, plain-language items, a status column. Mark the whole list "Drafted without a sourced template: review every item".
+For an engagement type the index does not cover, check whether another Doc Chaser plugin covers it: `doc-chaser-tax` (tax, IRS collection, payroll, bookkeeping, nonprofit and retirement plan lists); `doc-chaser-mortgage` (mortgage, SBA and business bank account lists). If one does, name it and say that its lists cover this. Otherwise say there is no bundled template, then draft a list in the same shape: sections, plain-language items, a status column. Mark the whole list "Drafted without a sourced template: review every item".
 
 ## Gotchas
 

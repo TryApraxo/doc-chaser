@@ -1,6 +1,6 @@
 ---
 name: building-document-request-lists
-description: Builds a client document request list (needs list, intake checklist) from bundled templates and exports it as Markdown or CSV. This core skill holds the general intake lists: opening a new legal matter and onboarding a marketing, design or web client. Tax, mortgage and legal or benefits lists come in the separate Doc Chaser plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal. Use when the user asks "what do I need from this new client", "intake checklist for a new matter", "agency onboarding list", or asks for a request list that no installed Doc Chaser plugin covers. Do NOT use to give legal advice or to review documents already received.
+description: Builds a client document request list (needs list, intake checklist) from bundled templates and exports it as Markdown or CSV. This core skill holds the general intake lists: opening a new legal matter and onboarding a marketing, design or web client. Tax, mortgage and legal or benefits lists come in the separate Doc Chaser plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal. Use when the user asks "what do I need from this new client", "intake checklist for a new matter", "agency onboarding list", or asks for a request list that no other available Doc Chaser plugin covers. Do NOT use to give legal advice or to review documents already received.
 license: MIT
 ---
 
@@ -35,7 +35,7 @@ Produce the list a firm sends a client at the start of an engagement: every docu
 
 ## No template fits
 
-For an engagement type the index does not cover, check whether another Doc Chaser plugin covers it: `doc-chaser-tax` (tax, IRS collection, payroll, bookkeeping, nonprofit and retirement plan lists); `doc-chaser-mortgage` (mortgage, SBA and business bank account lists); `doc-chaser-legal` (immigration, bankruptcy, employment, Social Security, VA, health coverage, student aid and disaster lists). If one does, tell the user to install it. Otherwise say there is no bundled template, then draft a list in the same shape: sections, plain-language items, a status column. Mark the whole list "Drafted without a sourced template: review every item".
+For an engagement type the index does not cover, check whether another Doc Chaser plugin covers it: `doc-chaser-tax` (tax, IRS collection, payroll, bookkeeping, nonprofit and retirement plan lists); `doc-chaser-mortgage` (mortgage, SBA and business bank account lists); `doc-chaser-legal` (immigration, bankruptcy, employment, Social Security, VA, health coverage, student aid and disaster lists). If one does, name it and say that its lists cover this. Otherwise say there is no bundled template, then draft a list in the same shape: sections, plain-language items, a status column. Mark the whole list "Drafted without a sourced template: review every item".
 
 ## Gotchas
 

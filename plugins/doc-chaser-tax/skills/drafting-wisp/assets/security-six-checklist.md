@@ -59,10 +59,10 @@ Mark each item Yes, No or N/A. Anything marked No goes in the open items table a
 
 | Item | Yes / No / N/A |
 |---|---|
-| Anti-virus (anti-malware) software is installed on all devices: laptops, desktops, routers, tablets and phones [4557] | [ ] |
+| All devices have anti-virus (anti-malware) software: laptops, desktops, routers, tablets and phones [4557] | [ ] |
 | Security software is set to update automatically [IR] [4557] | [ ] |
 | Automatic scans are configured, and files or media from outside sources are scanned before opening [IR] | [ ] |
-| Security software was downloaded from the vendor's own site, never from a pop-up or an e-mail link [IR] [4557] | [ ] |
+| Security software came from the vendor's own site, never from a pop-up or an e-mail link [IR] [4557] | [ ] |
 
 ## 2. Firewalls
 
@@ -70,7 +70,7 @@ Mark each item Yes, No or N/A. Anything marked No goes in the open items table a
 |---|---|
 | A firewall is in use: hardware, software or both [IR] | [ ] |
 | The operating system's built-in firewall is enabled, even if an external firewall is used [IR] | [ ] |
-| Everyone understands that a firewall does not protect against phishing or installed malware [IR] | [ ] |
+| Everyone understands that a firewall does not protect against phishing or malware already on a device [IR] | [ ] |
 
 ## 3. Two-factor authentication
 
@@ -104,7 +104,7 @@ Mark each item Yes, No or N/A. Anything marked No goes in the open items table a
 | Remote access to the office network uses both multi-factor authentication and a secure VPN [4557] | [ ] |
 | Public Wi-Fi is not used to access business e-mail or sensitive documents [4557] | [ ] |
 
-## Getting started
+## Where to start
 
 | Item | Yes / No / N/A |
 |---|---|

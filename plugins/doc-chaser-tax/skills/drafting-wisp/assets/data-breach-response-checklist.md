@@ -77,7 +77,7 @@ LIMITS
 - [ ] Secure physical areas potentially related to the breach; lock them and change access codes if needed [FTC]
 - [ ] Take all affected equipment offline immediately, but do not turn machines off until forensic experts arrive [FTC]
 - [ ] If a computer connected to the Internet is compromised, disconnect it from the Internet [4557]
-- [ ] Update credentials and passwords of authorized users [FTC]
+- [ ] Change the sign-in details and passwords of authorized users [FTC]
 - [ ] Remove any improperly posted personal information from the firm's website, and ask other sites that hold a copy to remove it [FTC]
 - [ ] Interview the people who discovered the breach and document the investigation [FTC]
 - [ ] Do not destroy any forensic evidence; preserve and review files or programs that may show how the breach occurred [FTC] [4557]

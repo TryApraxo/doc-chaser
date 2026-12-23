@@ -29,30 +29,20 @@ The full index, with a "use when" line for each file, is in [template-index.md](
 - "We have 320 clients and my admin spends about 50 minutes on each chasing documents, at $40 an hour. What does that cost a year?"
 - "She uploaded a January pay stub and half a bank statement. What do I still need, and what do I tell her?"
 
-## Install
+## Companion plugins
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add TryApraxo/doc-chaser
-```
-
-```bash
-claude plugin install doc-chaser@apraxo-plugins
-```
-
-The other Doc Chaser plugins (`doc-chaser`, `doc-chaser-tax`, `doc-chaser-mortgage`, `doc-chaser-legal`) install the same way and work alongside this one. To try it from a local copy without installing, run `claude --plugin-dir .` in this folder.
+This core plugin works on its own. `doc-chaser-tax`, `doc-chaser-mortgage` and `doc-chaser-legal` add source-backed request lists for those fields and work alongside it.
 
 ## Requirements
 
-None. The plugin is instructions, reference files and data only: no scripts, no programs and nothing to install.
+None. The plugin is instructions, reference files and data only, with no scripts and no programs.
 
 ## What the plugin runs, sends and stores
 
 - **Runs:** nothing. The plugin contains no scripts, hooks or programs. Where a calculation is needed, the skill gives Claude the formula or counting method and check cases.
 - **Sends:** nothing. The plugin has no MCP servers, no hooks and no network calls.
 - **Stores:** nothing. If you ask for a file, such as a request list as CSV, Claude writes it where you ask.
-- **Collects:** no personal data, no analytics, no credentials. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
+- **Collects:** no personal data, no analytics and no sign-in details. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
 
 Your conversation with Claude is handled under the terms of the Claude product you use; this plugin adds no data handling of its own.
 
@@ -70,15 +60,7 @@ Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exa
 - The document review checks completeness. It does not judge whether a document is genuine.
 - The chasing-cost calculator uses your numbers only. It contains no industry benchmarks.
 
-## Checks and evals
-
-```bash
-claude plugin validate --profile directory --strict .
-```
-
-```bash
-claude plugin eval .
-```
+## Evals
 
 The `evals/` folder holds three end-to-end cases, each run with and without the plugin.
 

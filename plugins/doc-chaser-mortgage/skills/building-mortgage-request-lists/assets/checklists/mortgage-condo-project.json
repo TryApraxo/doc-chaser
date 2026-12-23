@@ -5,7 +5,7 @@
   "jurisdiction": "US federal",
   "variant_of": "mortgage-project-review",
   "use_when": "Use when a conventional loan is secured by a unit in a condominium project and the project needs review: these items are collected from the HOA or its management company, alongside the borrower's own needs list (for example mortgage-conventional-salaried).",
-  "note": "Items follow the Fannie Mae Selling Guide project-standards topics B4-2.1-01, B4-2.1-03, B4-2.2-01 and B4-2.2-02 and insurance topics B7-3-07, B7-4-01 and B7-4-02 (dated 08/05/2026, except B4-2.1-03 dated 11/04/2026), plus Freddie Mac's Condominium Unit Mortgage FAQ. Form 1076 / Form 476 itself could not be downloaded, so its individual questions are not itemized. It does not cover co-op or PUD projects, FHA or VA condo approval, state condo law, or the eligibility decision itself.",
+  "note": "Items follow the Fannie Mae Selling Guide project-standards topics B4-2.1-01, B4-2.1-03, B4-2.2-01 and B4-2.2-02 and insurance topics B7-3-07, B7-4-01 and B7-4-02 (dated 08/05/2026, except B4-2.1-03 dated 11/04/2026), plus Freddie Mac's Condominium Unit Mortgage FAQ. Form 1076 / Form 476 itself could not be opened, so its individual questions are not itemized. It does not cover co-op or PUD projects, FHA or VA condo approval, state condo law, or the eligibility decision itself.",
   "sources": {
     "fnma-b4-2.1-01": {
       "name": "Fannie Mae Selling Guide, B4-2.1-01, General Information on Project Standards (08/05/2026)",

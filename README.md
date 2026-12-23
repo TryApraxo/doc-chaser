@@ -47,6 +47,12 @@ claude plugin install doc-chaser-legal@apraxo-plugins
 
 If you installed version 0.6.0 or earlier, which was a single plugin, the core `doc-chaser` plugin now holds only the shared skills. Install the field plugins to keep your request lists, WISP, gift letters and TRID dates.
 
+To try a plugin from a local copy without installing it, name its folder:
+
+```bash
+claude --plugin-dir plugins/doc-chaser-tax
+```
+
 ## Requirements
 
 None. The plugins are instructions, reference files and data only: no scripts, no programs and nothing to install.

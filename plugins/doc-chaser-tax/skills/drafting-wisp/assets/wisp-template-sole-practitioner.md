@@ -167,7 +167,7 @@ Every device that comes in contact with taxpayer data is listed in Attachment E 
 ### Network protection
 
 - Firewall protection, operating system security patches and all software are kept up to date on every computer that accesses, stores or processes PII.
-- Anti-virus and anti-malware security software is installed, kept up to date and set to update automatically on every device.
+- Anti-virus and anti-malware security software is in place, kept up to date and set to update automatically on every device.
 - Strong passwords of eight or more characters, with upper- and lower-case letters, numbers and special characters, are used. Passwords are changed every 365 days or when there is evidence of a compromise.
 - Firm passwords are not used on other sites, and personal passwords are not used for Firm business.
 - Event logging stays enabled on all systems containing PII. The DSC reviews the logs at intervals of no more than 90 days.
@@ -179,7 +179,7 @@ Every device that comes in contact with taxpayer data is listed in Attachment E 
 - Multi-factor authentication is used by anyone accessing client information on the Firm's systems: [LIST SYSTEMS WITH MFA ENABLED]
 - [LIST ANY SYSTEM WITHOUT MFA AND THE DATE IT WILL BE ENABLED, OR THE DSC'S WRITTEN APPROVAL OF AN EQUIVALENT CONTROL]
 - There are no shared passwords or accounts.
-- Password manager, if used: [NAME, OR NONE]. It stores credentials on a secure encrypted site and requires multi-factor authentication for new devices.
+- Password manager, if used: [NAME, OR NONE]. It stores sign-in details on a secure encrypted site and requires multi-factor authentication for new devices.
 
 ### Electronic data exchange
 
@@ -236,7 +236,7 @@ Signed: ______________________ Date: __________
 - Do not click a link or open an attachment that was not expected; call the sender to verify.
 - Use separate personal and business computers, mobile devices and e-mail accounts.
 - Do not connect personal or untrusted storage devices or hardware to business computers or networks.
-- Do not download software from an unknown web page.
+- Do not get software from an unknown web page.
 - Never respond to unsolicited calls asking for sensitive personal or business information, and never give out usernames or passwords.
 - Do not respond to pop-up windows; use a pop-up blocker.
 - Use strong passwords, do not reuse them, and change default passwords on devices immediately.

@@ -8,7 +8,7 @@
     {
       "name": "doc-chaser",
       "source": "./plugins/doc-chaser",
-      "description": "Client document chasing for professional-services firms: general intake request lists, received-document checks, client reminder sequences and the cost of chasing. Add doc-chaser-tax, doc-chaser-mortgage or doc-chaser-legal for source-backed request lists in those fields."
+      "description": "Client document chasing for professional-services firms: general intake request lists, received-document checks, client reminder sequences and the cost of chasing. Source-backed request lists for tax, mortgage and legal work come in the companion plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal."
     },
     {
       "name": "doc-chaser-tax",

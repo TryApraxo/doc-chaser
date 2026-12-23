@@ -7,8 +7,8 @@
   - `doc-chaser-tax`: tax request lists, WISP and Safeguards.
   - `doc-chaser-mortgage`: mortgage and SBA lists, TRID, gift letters and Reg B notices.
   - `doc-chaser-legal`: immigration, bankruptcy, EEOC, benefits and disaster lists.
-- The request-list skill comes as one skill per plugin: `building-document-request-lists` (core, general intake), `building-tax-request-lists`, `building-mortgage-request-lists` and `building-legal-request-lists`. Each has its own index and sources file, and tells the user which plugin to install when another field is asked for.
-- Plugins live in `plugins/<name>/`. `docs/` and the root README stay outside the plugin folders.
+- The request-list skill comes as one skill per plugin: `building-document-request-lists` (core, general intake), `building-tax-request-lists`, `building-mortgage-request-lists` and `building-legal-request-lists`. Each has its own index and sources file, and names the plugin that covers another field when one is asked for.
+- Plugins live in `plugins/<name>/`. `docs/` and the root README stay outside the plugin folders. Install steps and commands are in the root README only, because the directory does not accept them in a plugin's own text.
 - Evals moved into each plugin; two new cases for `doc-chaser-legal`.
 - **Upgrading from 0.6.0:** the core plugin no longer contains the tax, mortgage or legal lists. Install the field plugins you use.
 

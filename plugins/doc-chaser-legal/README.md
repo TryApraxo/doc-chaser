@@ -33,30 +33,20 @@ The full index, with a "use when" line for each file, is in [template-index.md](
 - "Her conditional green card expires in March and she is still married. What do we need for the I-751?"
 - "FEMA declared a disaster in their county. What should the family gather before applying?"
 
-## Install
+## Companion plugins
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add TryApraxo/doc-chaser
-```
-
-```bash
-claude plugin install doc-chaser-legal@apraxo-plugins
-```
-
-The other Doc Chaser plugins (`doc-chaser`, `doc-chaser-tax`, `doc-chaser-mortgage`, `doc-chaser-legal`) install the same way and work alongside this one. To try it from a local copy without installing, run `claude --plugin-dir .` in this folder.
+This plugin works on its own and alongside the others: `doc-chaser` (received-document checks, client reminders and the cost of chasing), `doc-chaser-tax` (tax and accounting) and `doc-chaser-mortgage` (mortgage and small-business lending).
 
 ## Requirements
 
-None. The plugin is instructions, reference files and data only: no scripts, no programs and nothing to install.
+None. The plugin is instructions, reference files and data only, with no scripts and no programs.
 
 ## What the plugin runs, sends and stores
 
 - **Runs:** nothing. The plugin contains no scripts, hooks or programs. Where a calculation is needed, the skill gives Claude the formula or counting method and check cases.
 - **Sends:** nothing. The plugin has no MCP servers, no hooks and no network calls.
 - **Stores:** nothing. If you ask for a file, such as a request list as CSV, Claude writes it where you ask.
-- **Collects:** no personal data, no analytics, no credentials. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
+- **Collects:** no personal data, no analytics and no sign-in details. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
 
 Your conversation with Claude is handled under the terms of the Claude product you use; this plugin adds no data handling of its own.
 
@@ -78,15 +68,7 @@ Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exa
 - Request lists collect documents. They do not decide eligibility, immigration status or legal strategy; the responsible lawyer or advocate does.
 - No USDA, SSA retirement or SSI lists yet: the official pages could not be read for this release.
 
-## Checks and evals
-
-```bash
-claude plugin validate --profile directory --strict .
-```
-
-```bash
-claude plugin eval .
-```
+## Evals
 
 The `evals/` folder holds two end-to-end cases, each run with and without the plugin.
 

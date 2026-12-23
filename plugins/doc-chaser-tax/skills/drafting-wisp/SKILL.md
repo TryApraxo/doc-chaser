@@ -55,5 +55,5 @@ In a live incident, give the checklist first and keep it short: who to contact a
 - **The retention period is the firm's decision.** Show the reference table in `references/safeguards-rule.md` and let them choose.
 - **Do not drop attachments.** A through F are part of the plan. Empty tables get one example row marked as an example, or a `[TO COMPLETE]` note.
 - **State breach laws are out of scope.** Say so, and tell the firm to check each state where its clients live.
-- **Do not collect secrets.** Never ask for or record passwords, account numbers or client data. The plan names systems and practices, not credentials.
+- **Keep sensitive details out.** Never ask for or record passwords, account numbers or client data. The plan names systems and practices, not sign-in details.
 - **Updating an existing plan.** Keep the firm's wording where it still holds, change what has changed, and list the changes at the end so the coordinator can record them as an addendum.

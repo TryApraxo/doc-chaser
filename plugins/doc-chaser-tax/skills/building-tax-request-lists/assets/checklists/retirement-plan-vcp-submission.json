@@ -5,7 +5,7 @@
   "jurisdiction": "US federal",
   "variant_of": "retirement-plan-correction",
   "use_when": "Use when a plan sponsor is filing a Voluntary Correction Program (VCP) submission with the IRS on Form 8950 to correct a retirement plan failure.",
-  "note": "Built from Rev. Proc. 2021-30 (EPCRS) sections 11.04 and 11.11, the Instructions for Form 8950 (Rev. January 2022) and the IRS page on VCP submission documents. It does not decide which failures exist, whether self-correction (SCP) is available, the correction method, or the user fee amount, and it does not cover Department of Labor programs.",
+  "note": "Built from Rev. Proc. 2021-30 (EPCRS) sections 11.04 and 11.11, the Instructions for Form 8950 (Rev. January 2022) and the IRS page on VCP submission documents. It does not decide which failures exist, whether self-correction is available, the correction method, or the user fee amount, and it does not cover Department of Labor programs.",
   "sources": {
     "rp-2021-30": {
       "name": "IRS, Rev. Proc. 2021-30, Employee Plans Compliance Resolution System (2021-31 I.R.B. 172)",

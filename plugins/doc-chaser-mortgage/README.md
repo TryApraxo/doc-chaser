@@ -36,30 +36,20 @@ The full index, with a "use when" line for each file, is in [template-index.md](
 - "FHA loan, the borrower's aunt is giving $8,000. Draft the gift letter."
 - "Application came in October 20 and we still have no bank statements. Draft the notice of incompleteness."
 
-## Install
+## Companion plugins
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add TryApraxo/doc-chaser
-```
-
-```bash
-claude plugin install doc-chaser-mortgage@apraxo-plugins
-```
-
-The other Doc Chaser plugins (`doc-chaser`, `doc-chaser-tax`, `doc-chaser-mortgage`, `doc-chaser-legal`) install the same way and work alongside this one. To try it from a local copy without installing, run `claude --plugin-dir .` in this folder.
+This plugin works on its own and alongside the others: `doc-chaser` (received-document checks, client reminders and the cost of chasing), `doc-chaser-tax` (tax and accounting) and `doc-chaser-legal` (legal and benefits work).
 
 ## Requirements
 
-None. The plugin is instructions, reference files and data only: no scripts, no programs and nothing to install.
+None. The plugin is instructions, reference files and data only, with no scripts and no programs.
 
 ## What the plugin runs, sends and stores
 
 - **Runs:** nothing. The plugin contains no scripts, hooks or programs. Where a calculation is needed, the skill gives Claude the formula or counting method and check cases.
 - **Sends:** nothing. The plugin has no MCP servers, no hooks and no network calls.
 - **Stores:** nothing. If you ask for a file, such as a request list as CSV, Claude writes it where you ask.
-- **Collects:** no personal data, no analytics, no credentials. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
+- **Collects:** no personal data, no analytics and no sign-in details. The skills tell Claude not to ask for passwords, account numbers or Social Security numbers.
 
 Your conversation with Claude is handled under the terms of the Claude product you use; this plugin adds no data handling of its own.
 
@@ -87,15 +77,7 @@ Sources were read on 2026-11-11 and 2026-11-26. Each template file names the exa
 - The VA list covers Certificate of Eligibility evidence only. The FHA list covers the automated-underwriting sections of the Handbook, not manual underwriting. The SBA 7(a) list is the regulation's minimum; lenders ask for more. No USDA list.
 - The notice of incomplete application covers Regulation B only, and the creditor chooses the response date.
 
-## Checks and evals
-
-```bash
-claude plugin validate --profile directory --strict .
-```
-
-```bash
-claude plugin eval .
-```
+## Evals
 
 The `evals/` folder holds six end-to-end cases, each run with and without the plugin.
 

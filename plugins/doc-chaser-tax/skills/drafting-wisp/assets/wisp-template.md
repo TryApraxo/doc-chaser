@@ -160,7 +160,7 @@ Everyone who uses the Firm's systems agrees to:
 - Not open unexpected email attachments or links; verify with the sender by phone first
 - Keep business and personal computers, phones and email accounts separate
 - Not connect personal or unknown storage devices to Firm computers or networks
-- Download software only with the DSC's approval
+- Add software only with the DSC's approval
 - Never give out usernames, passwords or details of the Firm's systems, and report any attempt to obtain them
 - Use strong, unique passwords and multi-factor authentication
 - Conduct online business only over a secure connection
