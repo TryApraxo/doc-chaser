@@ -118,6 +118,12 @@ Mark each item Yes, No or N/A. Anything marked No goes in the open items table a
 |---|---|---|---|
 | [ITEM] | [ACTION] | [OWNER] | [DATE] |
 
+## What the source tags mean
+
+- [IR] = IRS news release IR-2019-127 (July 16, 2019) on the "Security Six"
+- [4557] = IRS Publication 4557 (Rev. 6-2024), Safeguarding Taxpayer Data
+- [RULE] = FTC Safeguards Rule, 16 CFR Part 314. The number after it is the section.
+
 ---
 
 This is a draft checklist for the practitioner, and a security professional where needed, to review. It is not legal advice and does not certify compliance.

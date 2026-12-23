@@ -165,6 +165,14 @@ The FTC guide includes a model letter with the headings: What Happened, What Inf
 - [ ] Consult the professional insurance provider about data theft protection [4557]
 - [ ] Hold a post-incident review of the events and actions taken, decide whether operations must change, and keep the record as an addendum to the firm's Written Information Security Plan [5708]
 
+## What the source tags mean
+
+- [IRS] = IRS web page "Data theft information for tax professionals" (last reviewed or updated March 26, 2026)
+- [FTC] = FTC, "Data Breach Response: A Guide for Business" (August 2023)
+- [4557] = IRS Publication 4557 (Rev. 6-2024), Safeguarding Taxpayer Data
+- [5708] = IRS Publication 5708 (Rev. 8-2024), sample Reportable Event Policy
+- [RULE] = FTC Safeguards Rule, 16 CFR Part 314. The number after it is the section.
+
 ---
 
 This is a draft checklist for the practitioner, and for legal counsel and a security professional, to review. It is not legal advice.

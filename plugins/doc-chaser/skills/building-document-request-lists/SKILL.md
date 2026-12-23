@@ -1,6 +1,6 @@
 ---
 name: building-document-request-lists
-description: Builds a client document request list (needs list, intake checklist) from bundled templates and exports it as Markdown or CSV. This core skill holds the general intake lists: opening a new legal matter and onboarding a marketing, design or web client. Tax, mortgage and legal or benefits lists come in the separate Doc Chaser plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal. Use when the user asks "what do I need from this new client", "intake checklist for a new matter", "agency onboarding list", or asks for a request list that no other available Doc Chaser plugin covers. Do NOT use to give legal advice or to review documents already received.
+description: Builds a client document request list (needs list, intake checklist) from bundled templates and exports it as Markdown or CSV. This core skill holds the general intake lists, for opening a new legal matter and for onboarding a marketing, design or web client. Tax, mortgage and legal or benefits lists come in the separate Doc Chaser plugins doc-chaser-tax, doc-chaser-mortgage and doc-chaser-legal. Use when the user asks "what do I need from this new client", "intake checklist for a new matter", "agency onboarding list", or asks for a request list that no other available Doc Chaser plugin covers. Do NOT use to give legal advice or to review documents already received.
 license: MIT
 ---
 
