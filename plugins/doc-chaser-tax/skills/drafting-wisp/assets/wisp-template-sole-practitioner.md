@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Written Information Security Plan (WISP) for a one-person tax practice
 
 PURPOSE
@@ -71,7 +72,8 @@ LIMITS
 - State data security and breach notification laws are not covered.
 - This template does not make a firm compliant. Never state a control the
   practitioner has not confirmed.
--->
+
+---
 
 # Written Information Security Plan (WISP)
 

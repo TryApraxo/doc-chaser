@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Data theft response checklist for a tax professional
 
 PURPOSE
@@ -53,7 +54,8 @@ LIMITS
   condition; [4557] says "(if directed by IRS)". The step below follows [IRS]
   and notes the difference.
 - The incident record table and the Done/Date columns are layout.
--->
+
+---
 
 # Data theft response checklist
 

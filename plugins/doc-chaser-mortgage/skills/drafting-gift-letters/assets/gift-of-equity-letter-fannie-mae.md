@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Gift of equity letter for a conventional mortgage sold to Fannie Mae
 
 PURPOSE
@@ -55,7 +56,8 @@ LIMITS
   equity, transferred as a credit in the transaction. They are not separately
   listed letter contents.
 - The Selling Guide changes. Confirm the current topics before use.
--->
+
+---
 
 # Gift of Equity Letter (Fannie Mae)
 

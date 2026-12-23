@@ -29,7 +29,7 @@ Produce the formal last step of document chasing on a credit application: a writ
 
 3. **Work out the timing.** The notice must go out within 30 days after the incomplete application was received. Count 30 days from the received date (the rule says days, not business days) and show the result. An earlier oral request does not extend it. If the 30 days have already passed, say so plainly and tell the user to take it to compliance; still draft if asked.
 
-4. **Fill the template** in `assets/notice-of-incompleteness.md`: Variant A for a first written request, Variant B after an oral request. Keep the sample-form sentences as they are. List every missing item on its own line with any look-back period ("pay stubs for the last 30 days"). Use `[TO COMPLETE]` for anything unknown. Leave out the header comment.
+4. **Fill the template** in `assets/notice-of-incompleteness.md`: Variant A for a first written request, Variant B after an oral request. Keep the sample-form sentences as they are. List every missing item on its own line with any look-back period ("pay stubs for the last 30 days"). Use `[TO COMPLETE]` for anything unknown. Leave out the template's header.
 
 5. **Hand over** the full text of the notice in the reply, then the completed timing check from the template, then what happens next (information arrives in time, does not arrive, or arrives late).
 

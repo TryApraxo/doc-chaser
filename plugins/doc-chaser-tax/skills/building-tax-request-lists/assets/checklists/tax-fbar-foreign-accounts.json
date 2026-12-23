@@ -8,8 +8,8 @@
   "note": "Built from FinCEN's FBAR line item filing instructions (BSA E-Filing requirements for FinCEN Form 114, January 2017 v1.4), the IRS FBAR page and the IRS Instructions for Form 8938 (Rev. November 2021, still current per the IRS Form 8938 page). Whether the client meets either filing threshold is not decided by this list, and Forms 3520, 5471, 8621 and 8865 are not covered.",
   "sources": {
     "fincen-fbar": {
-      "name": "FinCEN, BSA Electronic Filing Requirements for Report of Foreign Bank and Financial Accounts (FinCEN Form 114), FBAR line item filing instructions (Release date January 2017, v1.4)",
-      "url": "https://www.fincen.gov/system/files/shared/FBAR%20Line%20Item%20Filing%20Instructions.pdf",
+      "name": "FinCEN, BSA Electronic Filing Requirements for Report of Foreign Bank and Financial Accounts (FinCEN Form 114), FBAR line item filing instructions (Release date January 2017, v1.4), linked from FinCEN's FBAR page",
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
       "retrieved": "2026-11-26"
     },
     "irs-fbar": {

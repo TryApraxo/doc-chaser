@@ -90,4 +90,4 @@ Before handing over a draft, confirm:
 - [ ] Retention period chosen by the firm
 - [ ] Incident contacts filled in (insurer, counsel)
 - [ ] Hardware and personnel tables have real rows
-- [ ] No `{{PLACEHOLDER}}` remains; unresolved items read `[TO COMPLETE: ...]`
+- [ ] No template placeholder such as `[FIRM NAME]` remains; unresolved items read `[TO COMPLETE: ...]`
