@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Gift letter for a VA-guaranteed home loan
 
 PURPOSE
@@ -46,7 +47,8 @@ LIMITS
   context.
 - Gifts of equity are not addressed in Topic 4.d.
 - Lender overlays are not covered. Confirm the current chapter before use.
--->
+
+---
 
 # Gift Letter (VA)
 

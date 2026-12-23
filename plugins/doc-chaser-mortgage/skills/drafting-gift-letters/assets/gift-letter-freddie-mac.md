@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Gift letter for a conventional mortgage sold to Freddie Mac
 
 PURPOSE
@@ -67,7 +68,8 @@ LIMITS
 - The relationship line is layout that supports element 2; the Guide asks
   for the donor category, not a specific relationship word.
 - The Guide changes. Confirm the current section before use.
--->
+
+---
 
 # Gift Letter (Freddie Mac)
 

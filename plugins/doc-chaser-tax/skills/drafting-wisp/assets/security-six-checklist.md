@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: IRS "Security Six" checklist for a tax practice
 
 PURPOSE
@@ -45,7 +46,8 @@ LIMITS
   either.
 - Ticking every box does not make a firm compliant with the Safeguards Rule.
 - The Yes/No/Date columns and the open items table are layout.
--->
+
+---
 
 # Security Six checklist
 

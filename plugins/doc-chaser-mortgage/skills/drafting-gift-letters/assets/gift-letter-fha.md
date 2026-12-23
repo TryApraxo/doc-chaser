@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Gift letter for an FHA-insured mortgage (Title II forward mortgage)
 
 PURPOSE
@@ -61,7 +62,8 @@ LIMITS
 - The donor-type tick boxes and the transfer checklist below restate the
   Handbook; they are not extra Handbook letter requirements.
 - The Handbook is revised often. Confirm the current edition before use.
--->
+
+---
 
 # Gift Letter (FHA)
 

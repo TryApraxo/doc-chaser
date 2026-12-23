@@ -34,7 +34,7 @@ Produce a gift letter that is complete the first time, and catch the facts that 
 
 3. **Run the checks** in the table below. If one fails, stop and tell the user before drafting.
 
-4. **Fill the chosen template.** Use `[TO COMPLETE]` for anything unknown; never invent a donor detail. Leave out the template's header comment. In the Fannie Mae template: For `{{AMOUNT_WORDING}}` write the actual amount in figures and words, or "up to" the maximum. Delete the trust or estate line unless it applies; if it does, name the trust or estate account.
+4. **Fill the chosen template.** Use `[TO COMPLETE]` for anything unknown; never invent a donor detail. Replace every other `[BRACKETED]` blank, and leave out the template's header when it has one. In the Fannie Mae template: For `[AMOUNT WORDING]` write the actual amount in figures and words, or "up to" the maximum. Delete the trust or estate line unless it applies; if it does, name the trust or estate account.
 
 5. **List the transfer evidence** to collect, matching how the money will move.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.1 (2026-12-22)
+
+- Templates for gift letters, incomplete-application notices, security plans and checklists: the notes at the top are now a visible header instead of a hidden comment. The skills leave the header out of the finished document.
+- `gift-letter-template.md` and `wisp-template.md` mark their blanks with `[SQUARE BRACKETS]`, like the other templates.
+- Four source links (NFIP claims checklist, 44 CFR Part 61, SBA Form 1919 and the FBAR filing instructions) now open the official page for the document instead of a coded file address.
+
 ## 0.7.0 (2026-12-15)
 
 - **Split into four plugins** in one marketplace, so that each stays under the plugin directory's 500 KiB text limit for organizations that are not Verified (0.5.0 and 0.6.0 were over it):

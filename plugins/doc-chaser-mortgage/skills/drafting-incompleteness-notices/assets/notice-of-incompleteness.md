@@ -1,4 +1,5 @@
-<!--
+**Header: notes for the drafter.** Leave this header out of the finished document. It ends at the first horizontal line.
+
 TEMPLATE: Notice of incomplete application (ECOA / Regulation B)
 
 PURPOSE
@@ -61,7 +62,8 @@ LIMITS
   calendar year may give the notifications in 1002.9 orally (1002.9(d)).
 - This covers Regulation B only. TRID, RESPA, HMDA, FCRA, state law and
   investor or agency deadlines are not covered.
--->
+
+---
 
 # Variant A: Notice of incomplete application
 

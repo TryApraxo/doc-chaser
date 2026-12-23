@@ -9,7 +9,7 @@
   "sources": {
     "nfip-checklist": {
       "name": "FEMA, NFIP Claims Checklist for Policyholders (January 2026; resource page dated May 06, 2026)",
-      "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2026-05/NFIP%20Claims%20Checklist%20for%20Policyholders.pdf",
+      "url": "https://www.floodsmart.gov/claims-checklist",
       "retrieved": "2026-11-26"
     },
     "floodsmart-claim": {
@@ -19,7 +19,7 @@
     },
     "sfip-dwelling": {
       "name": "eCFR, 44 CFR Part 61 Appendix A(1), Standard Flood Insurance Policy, Dwelling Form (as amended through 86 FR 48511, Aug. 31, 2021; eCFR version of 2026-11-20)",
-      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-20/title-44.xml?part=61&appendix=Appendix%20A(1)%20to%20Part%2061",
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61",
       "retrieved": "2026-11-26"
     }
   },
